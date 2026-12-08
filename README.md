@@ -86,7 +86,7 @@ Daily hands-on projects from the Udemy bootcamp, covering fundamentals, OOP, aut
 |---|---|---|
 | **AI/ML Intern** | IBM SkillsBuild x BharatCares (AICTE) | Aug 2026 – Sep 2026 |
 | **Gen AI & Cloud Computing Intern** | IBM SkillsBuild x BharatCares (AICTE) | Jun 2026 – Jul 2026 |
-| **Campus Representative** | GeeksforGeeks | Jun 2026 – Present |
+| **Campus Representative** | GeeksforGeeks | June 2026 – December 2026 |
 
 **At IBM SkillsBuild**
 - Built and deployed Exmentify end to end as the final internship project: FastAPI backend, Gemini streaming, Docker, AWS Elastic Beanstalk and CloudFront
